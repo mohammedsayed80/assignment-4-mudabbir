@@ -758,6 +758,11 @@ table tr ,table td{
         width: 100%;
         height: fit-content;
     }
+  aside{
+      width: 99%
+      overflow: hidden;
+      padding: 20px; 
+  } 
     .nav{
         flex-direction: column;
         gap: 30px;
